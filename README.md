@@ -109,7 +109,7 @@
    $${\Large\color{#ed458b}\textbf{Fictkins}}$$    
 
 <div align= "center">
-    <p align="center">$${\color{#f7e58b}\textbf{Elliot (WAAPP), Andrew (BD), Two Time (Forsaken), C!Eggchan(USMP)}}$$
+    <p align="center">$${\color{#f7e58b}\textbf{Elliot (WAAPP), Andrew (BD), Two Time (Forsaken), C!Eggchan(USMP), D9241(rblxstory) }}$$
 
 <details>
   <summary>
