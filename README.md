@@ -69,9 +69,8 @@
 </p>
 <div align= "center">
     <p align="center">$${\color{#ffe6b5}\textbf{@witheringpetals, @MMmozzarellaA, @WalkingCorps }}$$
-    <p align="center">$${\color{#ffe6b5}\textbf{@twottimey, @PlantedLegacy, @Missessishere}}$$
+    <p align="center">$${\color{#ffe6b5}\textbf{@twottimey, @Appleepi3, @Missessishere}}$$
     <p align="center">$${\color{#ffe6b5}\textbf{@chanceforgotdebtt, @Elliotwitness, @iloveoishisomuch }}$$
-    <p align="center">$${\color{#ffe6b5}\textbf{@Appleepi3 }}$$
      <p align="center">$${\color{#ffe6b5}\textbf{and a few more who doesn't have Github!}}$$
 </details>
   
